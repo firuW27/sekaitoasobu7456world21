@@ -53,10 +53,8 @@ header .app-version{font-size:.83em;font-weight:650;letter-spacing:.035em}
 .postcard-preview img{aspect-ratio:1.85}
 .postcard-preview .cardbody{border-top:1px solid var(--line)}
 .postcard-preview h3{font-weight:650;font-size:1em}
-.preview-message{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:.82em;line-height:1.5;margin:7px 0}
 .postcard-preview:hover{border-color:var(--green)}
 @media(max-width:500px){.daily-game{padding:14px;min-height:88px;gap:10px}.daily-label{font-size:1em}.portrait-postcard .postcard-text{padding:18px}.portrait-postcard .letter-message{font-size:1.06em;line-height:1.75}.postcard-preview .cardbody{padding:10px}.postcard-preview h3{font-size:.93em}}
-.decorative-stamp{margin-right:auto;opacity:.75;font-size:1.05em;font-weight:400}
 .portrait-postcard.frame-0,.postcard-preview.frame-0{border-color:#a7b99d}
 .portrait-postcard.frame-1,.postcard-preview.frame-1{border-color:#9bb8cb}
 .portrait-postcard.frame-2,.postcard-preview.frame-2{border-color:#d0b078}
@@ -115,15 +113,13 @@ summary{min-height:48px;padding:10px 0;cursor:pointer}
  body.large .tiles{grid-template-columns:1fr}
  body.large .tile{flex-direction:row;justify-content:flex-start;text-align:left;padding:14px;min-height:88px}
  body.large .tile-label{flex:1;width:auto}
- body.large .game-grid,body.large .postcard-album{grid-template-columns:1fr}
+ body.large .game-grid{grid-template-columns:1fr}
 }
 @media(max-width:500px){
  .game-grid{grid-template-columns:1fr}
  .game-grid button{font-size:1em;min-height:64px}
- .postcard-album{grid-template-columns:1fr}
  .postcard-preview .cardbody{padding:14px}
  .postcard-preview h3{font-size:1em}
- .postcard-preview .preview-message{font-size:.9em}
  .postcard-preview .cardbody small{font-size:.82em}
  .choices.long-choices{grid-template-columns:1fr}
  .choices.long-choices button{min-height:65px}
@@ -166,10 +162,28 @@ summary{min-height:48px;padding:10px 0;cursor:pointer}
 @media(max-width:420px){
  .postcard-signature{gap:8px}
  .sender-stamp{padding:5px 7px;font-size:1.2em}
- body.large .postcard-signature{display:grid;grid-template-columns:1fr auto;gap:8px}
- body.large .postcard-signature>span:nth-child(2){grid-column:1/-1;grid-row:1;text-align:right;white-space:nowrap}
 }
-@media(max-width:360px){
- .postcard-signature{display:grid;grid-template-columns:1fr auto;gap:8px}
- .postcard-signature>span:nth-child(2){grid-column:1/-1;grid-row:1;text-align:right;white-space:nowrap}
+
+/* Ver.1.4.0: only the true sender; compact tap-to-open album. */
+.postcard-signature{display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right}
+.sender-label{font-size:.82em;color:var(--muted);font-weight:500}
+.sender-identity{display:flex;gap:9px;align-items:center;justify-content:flex-end;max-width:100%}
+.sender-name{font-size:1.16em;white-space:nowrap;font-weight:700}
+.sender-stamp{display:inline-block;flex:none;font-size:1.5em;line-height:1.2;padding:5px 8px;border:0}
+.album-help{font-size:.92em;color:var(--ink);margin:0}
+.postcard-album{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+.postcard-album .postcard-preview{display:flex;flex-direction:column;min-width:0;min-height:100px;overflow:hidden;text-align:center;padding:0;border-width:1px}
+.postcard-album .postcard-preview img{aspect-ratio:1.85;width:100%;object-fit:cover;display:block;flex:none;background:var(--soft)}
+.postcard-album .cardbody{padding:7px 5px 9px;display:flex;flex:1;flex-direction:column;justify-content:center;gap:4px;width:100%}
+.album-sender{font-size:.9em;font-weight:700;white-space:nowrap;line-height:1.4;color:var(--ink)}
+.album-card-meta{display:flex;align-items:center;justify-content:center;gap:4px;font-size:.76em;line-height:1.3;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.album-favorite{color:var(--green2)}
+@media(min-width:650px){
+ .postcard-album{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+}
+@media(min-width:850px){
+ .postcard-album{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:310px){
+ .postcard-album{grid-template-columns:1fr}
 }
