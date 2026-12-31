@@ -24,3 +24,42 @@ header .app-version{font-size:.83em;font-weight:650;letter-spacing:.035em}
 .read-letter{font-size:.88em}
 @media(max-width:500px){.page-nav .back-button{padding:10px 12px;min-height:58px;font-size:.93em;gap:5px}.page-nav .home-button{padding:9px 10px;font-size:.85em;min-height:58px}.page-nav{gap:6px}.page-title{font-size:1.26em}.letter-message{font-size:1.06em}.next-actions button{font-size:1em}}
 @media(max-width:350px){.page-nav .home-button span{display:none}.page-nav .back-button{font-size:.85em;padding:8px}.page-nav .home-button{padding:7px}}
+
+/* Ver.1.2.0: neutral game menu, feedback text, and rectangular postcards. */
+.daily-intro{margin:4px 0 2px;color:var(--muted)}
+.daily-games{display:grid;gap:12px}
+.daily-game{display:flex;align-items:center;gap:14px;text-align:left;min-height:96px;width:100%;background:var(--panel);border:1px solid var(--line);box-shadow:none;outline-offset:3px;color:var(--ink);padding:16px;border-radius:14px}
+.daily-game:hover,.daily-game:active,.daily-game:focus:not(:focus-visible){background:var(--panel);border-color:var(--line);box-shadow:none}
+.daily-game:focus:not(:focus-visible){outline:none}
+.daily-game:focus-visible{outline:3px dashed var(--green2);border-color:var(--line)}
+.daily-icon{font-size:1.65em;flex-shrink:0}
+.daily-label{flex:1;min-width:0;font-size:1.08em}
+.daily-label small{display:block;margin-top:5px;font-weight:400;font-size:.78em;color:var(--muted)}
+.completed-note{display:block;color:var(--green2);font-weight:650}
+.daily-arrow{font-size:1.7em;color:var(--muted);font-weight:400;flex-shrink:0}
+.game-feedback{margin:14px 0 4px;padding:0;text-align:center;font-size:1.04em;font-weight:500;line-height:1.6;white-space:normal;background:none;border:0;box-shadow:none}
+.game-feedback.encouragement{color:var(--green2);font-weight:650}
+.game-feedback.guidance{color:var(--muted)}
+.portrait-postcard{border:2px solid var(--line);border-radius:0;overflow:hidden;background:var(--panel);box-shadow:none;max-width:660px;width:100%;margin:0 auto}
+.portrait-postcard img{aspect-ratio:1.85;width:100%;object-fit:cover;display:block}
+.portrait-postcard .postcard-text{border:0;border-top:1px solid var(--line);background:var(--panel);padding:24px}
+.postcard-region{color:var(--muted);font-size:.92em;font-weight:600}
+.portrait-postcard .letter-message{font-size:1.1em;line-height:1.85;font-weight:500;margin:12px 0}
+.seasonal-greeting{font-size:1em;line-height:1.7}
+.postcard-signature{display:flex;align-items:center;justify-content:flex-end;gap:14px;border-top:1px solid var(--line);margin-top:18px;padding-top:14px;font-weight:650;color:var(--green2)}
+.sender-stamp{border:2px dashed var(--line);padding:6px 12px;font-size:1.5em}
+.postcard-meta{max-width:660px;width:100%;margin:auto}
+.postcard-preview{border-radius:0;border:1px solid var(--line);background:var(--panel);font-weight:400;box-shadow:none;}
+.postcard-preview img{aspect-ratio:1.85}
+.postcard-preview .cardbody{border-top:1px solid var(--line)}
+.postcard-preview h3{font-weight:650;font-size:1em}
+.preview-message{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:.82em;line-height:1.5;margin:7px 0}
+.postcard-preview:hover{border-color:var(--green)}
+@media(max-width:500px){.daily-game{padding:14px;min-height:88px;gap:10px}.daily-label{font-size:1em}.portrait-postcard .postcard-text{padding:18px}.portrait-postcard .letter-message{font-size:1.06em;line-height:1.75}.postcard-preview .cardbody{padding:10px}.postcard-preview h3{font-size:.93em}}
+.decorative-stamp{margin-right:auto;opacity:.75;font-size:1.05em;font-weight:400}
+.portrait-postcard.frame-0,.postcard-preview.frame-0{border-color:#a7b99d}
+.portrait-postcard.frame-1,.postcard-preview.frame-1{border-color:#9bb8cb}
+.portrait-postcard.frame-2,.postcard-preview.frame-2{border-color:#d0b078}
+.portrait-postcard.frame-3,.postcard-preview.frame-3{border-color:#cba3ba}
+.portrait-postcard.frame-4,.postcard-preview.frame-4{border-color:#a3b7a7}
+.portrait-postcard.frame-5,.postcard-preview.frame-5{border-color:#b3abc9}
